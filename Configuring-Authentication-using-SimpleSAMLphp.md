@@ -20,7 +20,7 @@ cd into SimpleSAMLphp cert directory (on your local computer) and create a self-
 cd into SimpleSAMLphp/config directory and edit authsources.php
 In the "default-sp" section, change
 
-`"idp" => null,  
+```"idp" => null,  
 to: "idp" => "https://idp.someurl.edu/',
 
 and add the following:
@@ -29,5 +29,6 @@ and add the following:
    'authproc' => array(
      20 => 'saml:NameIDAttribute',
    ),
-
+```
+more coming soon
 
