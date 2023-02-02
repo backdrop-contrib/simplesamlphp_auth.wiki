@@ -22,9 +22,10 @@ In the "default-sp" section, change
 
 "idp" => null,  
 to: 
-``` "idp" => "https://idp.someurl.edu/',
+``` "idp" => "https://idp.someurl.edu/', ``` 
 
 and add the following:
+``` 
    'privatekey' => 'saml.pem',
    'certificate' => 'saml.crt',
    'authproc' => array(
@@ -50,4 +51,4 @@ and add the following to the bottom of the file:
 ```
 Config might be using certData instead of certFingerprint.
 
-
+more coming soon
