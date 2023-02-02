@@ -1,4 +1,4 @@
-Based on [article from Stanford Open Source Lab] (https://opensource.stanford.edu/sunet-authentication-drupal-using-simplesamlphp)
+Based on [text](https://opensource.stanford.edu/sunet-authentication-drupal-using-simplesamlphp) [article from Stanford Open Source Lab] (https://opensource.stanford.edu/sunet-authentication-drupal-using-simplesamlphp)
 
 ## Overview
 The following files are used in configuration
