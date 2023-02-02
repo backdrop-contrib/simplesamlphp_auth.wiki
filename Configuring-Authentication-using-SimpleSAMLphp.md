@@ -20,8 +20,9 @@ cd into SimpleSAMLphp cert directory (on your local computer) and create a self-
 cd into SimpleSAMLphp/config directory and edit authsources.php
 In the "default-sp" section, change
 
-```"idp" => null,  
-to: "idp" => "https://idp.someurl.edu/',
+"idp" => null,  
+to: 
+``` "idp" => "https://idp.someurl.edu/',
 
 and add the following:
    'privatekey' => 'saml.pem',
@@ -31,4 +32,22 @@ and add the following:
    ),
 ```
 more coming soon
+
+### Setting remote IDP sources
+
+cd into SimpleSAMLphp metadata directory and edit saml20-idp-remote.php
+
+and add the following to the bottom of the file:
+
+```$metadata['https://idp.someurl.edu/'] = array(
+ 'name' => array(
+   'en' => 'Your University AuthService',
+ ),
+ 'description'         => 'Your University AuthService',
+ 'SingleSignOnService' => 'https://login.someurl.edu/idp/SSO',
+  'certFingerprint' 	=> 'add value here'
+);
+```
+Config might be using certData instead of certFingerprint.
+
 
