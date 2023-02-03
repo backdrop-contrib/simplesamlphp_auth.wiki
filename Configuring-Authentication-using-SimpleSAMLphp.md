@@ -53,25 +53,21 @@ Config might be using certData instead of certFingerprint.
 
 ### Set your config.php
 
-Set your config.php
-
 Stay in the config directory and edit config.php
 
-Make sure the following config options are set:
-    'baseurlpath' => 'https://<YOUR WEB SERVER HOSTNAME>.someurl.edu/simplesaml/',
-    'certdir' => "/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/cert/',
-    'metadatadir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/metadata/',
-    'attributenamemapdir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/attributemap/',
-    'loggingdir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/log/',
-    'datadir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/data/',
-Change auth.adminpassword to something better than "123"
-Change secretsalt to something other than default by following instructions in config.php
-Change technicalcontact_name and technicalcontact_email to your name and email address - this is the address where email will be sent from the “email administrator” box available on the error page. 
-Change timezone to 'America/Los_Angeles"
+* Make sure the following config options are set:
+    `'baseurlpath' => 'https://<YOUR WEB SERVER HOSTNAME>.someurl.edu/simplesaml/',`
+    `'certdir' => "/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/cert/',`
+    `'metadatadir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/metadata/',`
+    `'attributenamemapdir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/attributemap/',`
+    `'loggingdir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/log/',`
+    `'datadir' => '/<YOUR SIMPLESAMLPHP LOCATION>/simplesamlphp/data/',`
+* Change auth.adminpassword to something better than "123"
+* Change secretsalt to something other than default by following instructions in config.php
+* Change technicalcontact_name and technicalcontact_email to your name and email address - this is the address where email will be sent from the “email administrator” box available on the error page. 
+* Change timezone to 'America/Los_Angeles"
 
-
-
-Change "enable.saml20-idp" to true
+* Change "enable.saml20-idp" to true
 Replace the "authproc.sp" section with the following:
 
     'authproc.sp' => array(
