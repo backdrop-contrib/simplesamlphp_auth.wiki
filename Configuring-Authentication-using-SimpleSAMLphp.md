@@ -69,7 +69,7 @@ Stay in the config directory and edit config.php
 
 * Change "enable.saml20-idp" to true
 Replace the "authproc.sp" section with the following:
-
+```
     'authproc.sp' => array(
         10 => array(
             'class' => 'core:AttributeMap', 'removeurnprefix',
@@ -87,6 +87,8 @@ Replace the "authproc.sp" section with the following:
         90 => 'core:LanguageAdaptor',
 
     ),
+
+```
 It is recommended that you do not use "store.type" => "phpsession". 
 
 If PHP on your server includes memcache, change "store.type" => "memcache" and (other memcache configuration TBD). 
