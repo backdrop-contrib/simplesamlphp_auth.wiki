@@ -96,3 +96,14 @@ If PHP on your server includes memcache, change "store.type" => "memcache" and (
 Otherwise, change 
 "store.type" => "sql",
 and set store.sql.dsn, store.sql.username, and store.sql.password to access your Drupal database.
+
+### Test SimpleSamlphp Library and get metadata
+ 
+* Go to your website at https://<YOUR WEB SERVER HOSTNAME>.someurl.edu/simplesaml/ and click Configuration tab.
+* Go to the configuration tab and run the "sanity check"  to see if you are still sane.
+* Go to federation tab and click "SAML 2.0 SP Metadata" for "default-sp"
+* Copy the metadata to your clipboard
+* Submit metadata to your SP (service provider) 
+
+**Last step -  Configure your module**
+
