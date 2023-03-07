@@ -105,9 +105,11 @@ and set store.sql.dsn, store.sql.username, and store.sql.password to access your
 * Copy the metadata to your clipboard
 * Submit metadata to your SP (service provider) 
 
-**Last step -  Configure your module**
+### Last step -  Configure your module 
+
 * Enable module
 * Configure options /admin/config/people/simplesamlphp_auth
 * Enter the location of simplesamlphp directory.   If you are working on Pantheon, this will be defined in settings.php file.
 * Check other options as required for your site
+* Place blocks with "simpleSAMLphp authentication" in the region of a layout to provide login link to users
 
