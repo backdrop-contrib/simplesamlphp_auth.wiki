@@ -10,7 +10,7 @@ The following files are used in configuration
 ### Setting  SimpleSAMLphp library
 Download SimpleSAMLphp from https://simplesamlphp.org/download
 Unzip into a directory and tell server where library is located
-[Here is example ](https://pantheon.io/docs/shibboleth-sso/)of instructions for adding library in directory /private/simplesamlphp/www  and setting symlink
+[Here is example provided by Pantheon](https://pantheon.io/docs/shibboleth-sso/)of instructions for adding library in directory /private/simplesamlphp/www  and setting symlink
 
 ### Server SSL certificate and https connection
 Make sure the web server has a valid SSL certificate and set up for https. 
